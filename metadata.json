@@ -1,0 +1,8 @@
+{
+  "name": "VaultEnv",
+  "description": "End-to-end encrypted .env secrets manager for solo developers and small teams with role-based access, environment diffs, and one-command CLI sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
